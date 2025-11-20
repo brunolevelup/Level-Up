@@ -1,0 +1,7 @@
+{
+  "name": "Team Timezone Overlap",
+  "description": "A Neo-Brutalist dashboard for visualizing distributed team availability and finding overlap hours.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
